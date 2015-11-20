@@ -5,7 +5,8 @@ This is the Wiki page for my implementation of APSP that uses a learning heurist
 For the learning model:
 * Cross validation results (R^2, Average error, etc...)
 * Plot of regression error (y_pred vs y_label)
-For the graph search
+
+For the graph search:
 * Average % of edges pruned
 * Max % edges pruned
 * Average percent error
